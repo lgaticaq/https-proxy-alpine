@@ -1,4 +1,4 @@
-FROM haproxy:alpine@sha256:b37e7cac62a6071b42bcee49a36903ac909cedfdb0e3518ce86122d7a0f3ae3a
+FROM haproxy:alpine@sha256:40615cff788b04aff0d6c8a4565cda3c3cdace27fcd2f637629d55f438fca609
 
 LABEL maintainer "Leonardo Gatica <lgatica@protonmail.com>"
 
